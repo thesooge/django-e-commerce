@@ -1,44 +1,31 @@
+# Django E-Commerce
 
+A Django e-commerce project running on Docker with PostgreSQL — a practical starting point for building a containerized Django shop.
 
-# What is this project?
-<span><img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=green" /></span>
-<span><img src="https://img.shields.io/badge/Docker-2CA5E0?style=flat&logo=docker&logoColor=white" /></span>
-<span><img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white" /></span>
+## Tech stack
 
-This is a boilerplate to start a django project with postgresql as database running on docker.
+- Django · PostgreSQL
+- Docker / docker-compose
 
-# How to use?
+## Getting started
 
-<strong>If you want to get notified about the future changes Follow my github account.</strong>
-
-First clone the project.
+Make sure Docker is running, then:
 
 ```bash
-git clone https://github.com/hadiMh/Django_Docker_with_PostgreSql.git
-```
-
-Then make sure Docker is running.
-* If you are on windows click on the Docker Desktop icon and wait for about a minute.
-
-Then in the project directory run this command:
-
-```bash
+git clone https://github.com/thesooge/django-e-commerce.git
+cd django-e-commerce
 docker-compose up --build
 ```
 
-It will create two containers:
-One for Django and one for PostgreSql as the database for the project.
-All the required packages will be installed.
+This starts two containers: one for Django and one for PostgreSQL, with all required packages installed.
 
-### Install a new package.
-* Attention:
-If you want to install a package for django project you should run this command:
+### Installing a new package
 
 ```bash
 docker-compose exec web pip install <package-name>
-``` 
-
-Don't forget to add the new package to requirements.txt for further use:
-```bash
 docker-compose exec web pip freeze > requirements.txt
 ```
+
+## Author
+
+Mohammadreza Baheriosgouei — AI & Data Science student at JMU Würzburg, backend developer. See also [Mobile-Market](https://mobilemilani.ir), my full-stack Django e-commerce platform in production.
